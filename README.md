@@ -6,6 +6,12 @@ I’m **Lishuai Dong**, a student at Harbin Institute of Technology, Shenzhen. I
 
 ## GUI agents & paper reproductions
 
+**Hyperagents Transfer Lab**
+
+把解题程序和负责改进它的程序拆开迁移。对照论文中五次奥数评分实验，再用可以在笔记本上运行的检索任务，沿着同一棵谱系查看改进策略如何改变。
+
+[四组迁移实验](https://lishuaidong333.github.io/hyperagents-transfer-lab/) · [论文表 4 复算](https://lishuaidong333.github.io/hyperagents-transfer-lab/paper-replay/) · [源码与运行说明](https://github.com/LIshuaiDong333/hyperagents-transfer-lab)
+
 **GUI Harvest Lab**
 
 从同一版桌面操作策略出发，比较原版与更新后的改进器。先读两轮实验如何分叉，再对照预算、失败证据和留出任务的表现。
