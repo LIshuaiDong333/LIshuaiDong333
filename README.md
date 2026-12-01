@@ -10,34 +10,34 @@ I’m **Lishuai Dong**, a student at Harbin Institute of Technology, Shenzhen. I
 
 把解题程序和负责改进它的程序拆开迁移。对照论文中五次奥数评分实验，再用可以在笔记本上运行的检索任务，沿着同一棵谱系查看改进策略如何改变。
 
-[四组迁移实验](https://lishuaidong333.github.io/hyperagents-transfer-lab/) · [论文表 4 复算](https://lishuaidong333.github.io/hyperagents-transfer-lab/paper-replay/) · [源码与运行说明](https://github.com/LIshuaiDong333/hyperagents-transfer-lab)
+[四组迁移实验](https://lishuaidong333.github.io/hyperagents-transfer-lab/) · [换一种源节点选择策略](https://lishuaidong333.github.io/hyperagents-transfer-lab/#source-selection) · [论文表 4 复算](https://lishuaidong333.github.io/hyperagents-transfer-lab/paper-replay/) · [源码与运行说明](https://github.com/LIshuaiDong333/hyperagents-transfer-lab)
 
 **GUI Harvest Lab**
 
 从同一版桌面操作策略出发，比较原版与更新后的改进器。先读两轮实验如何分叉，再对照预算、失败证据和留出任务的表现。
 
-[交互实验](https://lishuaidong333.github.io/gui-harvest-lab/) · [复现与运行说明](https://github.com/LIshuaiDong333/gui-harvest-lab) · [GUI-HARVEST 论文](https://arxiv.org/abs/2610.00948) · [MetaRSI 论文](https://arxiv.org/abs/2609.06396)
+[交互实验](https://lishuaidong333.github.io/gui-harvest-lab/) · [改变规则采纳门槛](https://lishuaidong333.github.io/gui-harvest-lab/#promotion-floor) · [复现与运行说明](https://github.com/LIshuaiDong333/gui-harvest-lab) · [GUI-HARVEST 论文](https://arxiv.org/abs/2610.00948) · [MetaRSI 论文](https://arxiv.org/abs/2609.06396)
 
 **Trajectory Lens**
 
 Can a keyboard shortcut complete every milestone while following a different path? Compare actions and screen-state evidence in two recorded browser runs.
 
-[Inspect the recording](https://lishuaidong333.github.io/trajectory-lens/?example=recording) · [Evaluator & CLI](https://github.com/LIshuaiDong333/trajectory-lens) · [Capture the example](https://github.com/LIshuaiDong333/trajectory-lens/tree/main/examples/playwright)
+[Inspect the recording](https://lishuaidong333.github.io/trajectory-lens/?example=recording) · [Find the shortest evidence gap that breaks a milestone](https://lishuaidong333.github.io/trajectory-lens/?example=recording#evidence-blackout) · [Evaluator & CLI](https://github.com/LIshuaiDong333/trajectory-lens) · [Capture the example](https://github.com/LIshuaiDong333/trajectory-lens/tree/main/examples/playwright)
 
 **Paper Replay Lab**
 
 四篇论文，四个可运行的实验。从多视角 GUI 定位、视觉数学推理读到差分注意力和分词，逐项核对论文数值、公开数据与实测差异。
 
-[中文交互讲解](https://lishuaidong333.github.io/paper-replay-lab/) · [代码与复现指南](https://github.com/LIshuaiDong333/paper-replay-lab)
+[中文交互讲解](https://lishuaidong333.github.io/paper-replay-lab/) · [用三次变体抽查发现失败](https://lishuaidong333.github.io/paper-replay-lab/#variant-audit) · [代码与复现指南](https://github.com/LIshuaiDong333/paper-replay-lab)
 
 ## Interactive systems
 
 | Experiment | What to try | Source |
 | --- | --- | --- |
-| [KV Serving Lab](https://lishuaidong333.github.io/kv-serving-lab/?example=azure) | Hold arrivals fixed. Compare first-token latency and throughput while tracing KV page ownership. | [Code](https://github.com/LIshuaiDong333/kv-serving-lab) · [Azure sample](https://github.com/LIshuaiDong333/kv-serving-lab/tree/main/examples/azure) |
-| [Cache Loom](https://lishuaidong333.github.io/cache-loom/) | Vary associativity at equal capacity, then explain the misses using reuse distances. | [Code](https://github.com/LIshuaiDong333/cache-loom) |
-| [Runqueue Studio](https://lishuaidong333.github.io/runqueue-studio/) | Give four schedulers the same arrivals and locate the preemptions on a timeline. | [Code](https://github.com/LIshuaiDong333/runqueue-studio) |
-| [Join Garden](https://lishuaidong333.github.io/join-garden/) | Give a hash join and a nested-loop join the same skewed tables. Trace the output to its source rows. | [Code](https://github.com/LIshuaiDong333/join-garden) |
+| [KV Serving Lab](https://lishuaidong333.github.io/kv-serving-lab/?example=azure) | Remove one request and measure how its neighbours’ wait for the first token changes. [Replay request interference](https://lishuaidong333.github.io/kv-serving-lab/#request-interference) | [Code](https://github.com/LIshuaiDong333/kv-serving-lab) · [Azure sample](https://github.com/LIshuaiDong333/kv-serving-lab/tree/main/examples/azure) |
+| [Cache Loom](https://lishuaidong333.github.io/cache-loom/) | Relocate a single block and inspect the accesses that switch between hits and misses. [Try a new placement](https://lishuaidong333.github.io/cache-loom/#block-relocation) | [Code](https://github.com/LIshuaiDong333/cache-loom) |
+| [Runqueue Studio](https://lishuaidong333.github.io/runqueue-studio/) | Shift one arrival and find the first scheduling decision that changes. [Compare the timelines](https://lishuaidong333.github.io/runqueue-studio/#arrival-ripple) | [Code](https://github.com/LIshuaiDong333/runqueue-studio) |
+| [Join Garden](https://lishuaidong333.github.io/join-garden/) | Withdraw one source row and trace which matches disappear or become NULL-padded rows. [Inspect the join](https://lishuaidong333.github.io/join-garden/#row-withdrawal) | [Code](https://github.com/LIshuaiDong333/join-garden) |
 
 ## Systems projects & coursework
 
